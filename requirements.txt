@@ -1,0 +1,5 @@
+PyQt5>=5.15
+SpeechRecognition>=3.8
+keyboard>=0.13
+openai>=0.27
+# On Windows, install PyAudio separately (wheel) or use pipwin: pip install pipwin; pipwin install pyaudio
